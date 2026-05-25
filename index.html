@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ngjarje Kulturore</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #74ebd5, #acb6e5);
+}
+
+header {
+    background: rgba(44, 62, 80, 0.95);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    backdrop-filter: blur(10px);
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #1abc9c;
+}
+
+section {
+    scroll-margin-top: 100px;
+    padding: 30px;
+    margin: 30px auto;
+    width: 85%;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+h2 {
+    color: #2c3e50;
+}
+
+.members {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.member {
+    background: linear-gradient(135deg, #1abc9c, #16a085);
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: bold;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.member:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+button {
+    padding: 15px;
+    background: linear-gradient(135deg, #3498db, #6dd5fa);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(44, 62, 80, 0.95);
+    color: white;
+    margin-top: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Ngjarje Kulturore</h1>
+    <nav>
+        <a href="#pershkrimi">Përshkrimi</a>
+        <a href="#grupi">Grupi</a>
+        <a href="#info">Informacione</a>
+    </nav>
+</header>
+
+<section id="pershkrimi">
+    <h2>Përshkrimi</h2>
+    <p>
+        Ngjarjet kulturore janë aktivitete të rëndësishme që promovojnë artin, traditat dhe historinë e një vendi.
+        Këto përfshijnë festivale, ekspozita, koncerte dhe aktivitete të tjera që ndihmojnë në ruajtjen dhe zhvillimin
+        e kulturës. Në Shqipëri, këto ngjarje janë një pjesë shumë e rëndësishme e jetës shoqërore.
+    </p>
+</section>
+
+<section id="grupi">
+    <h2>Anëtarët e Grupit</h2>
+    <div class="members">
+        <div class="member">Armand Rama</div>
+        <div class="member">Renato Pengu</div>
+        <div class="member">Marikena Lika</div>
+        <div class="member">Selda Cani</div>
+        <div class="member">Diona Mahmuti</div>
+        <div class="member">Brajan Dervishi</div>
+    </div>
+</section>
+
+<section id="info">
+    <h2>Informacione Shtesë</h2>
+    <p>Kliko një nga temat më poshtë për të mësuar më shumë:</p>
+
+    <div class="buttons">
+        <button onclick="goToPage('https://vinnyscool.github.io/Coachella/')">Coachella</button>
+        <button onclick="goToPage('https://vinnyscool.github.io/Kalendari/')">Kalendari i Ngjarjeve Kulturore</button>
+        <button onclick="goToPage('https://vinnyscool.github.io/Info/')">Informacion shtesë</button>
+        <button onclick="goToPage('https://vinnyscool.github.io/DitaEVeres/')">Dita E Verës</button>
+        <button onclick="goToPage('https://vinnyscool.github.io/Festivali-Folklorik-Kombetar-i-Gjirokastres/')">Festivali Folklorik Kombëtar i Gjirokastrës</button>
+        <button onclick="goToPage('https://vinnyscool.github.io/Tjera/')">Ngjarje të tjera</button>
+    </div>
+</section>
+
+<footer>
+    <p>©Projekt TIK - Shkolla "Qemal Stafa"</p>
+</footer>
+
+<script>
+function goToPage(page) {
+    window.location.href = page;
+}
+</script>
+
+</body>
+</html>
